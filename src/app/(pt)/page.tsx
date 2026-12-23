@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 import { Anton, JetBrains_Mono, Space_Grotesk } from 'next/font/google';
 import { getPageMetadata, getPersonJsonLd } from '@/content/seo';
-import V2Experience from './v2/V2Experience';
-import './v2/v2.css';
+import V2Experience from '@/app/v2/V2Experience';
+import '@/app/v2/v2.css';
 
 const displayFont = Anton({
   subsets: ['latin'],

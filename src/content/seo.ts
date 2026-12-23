@@ -58,6 +58,29 @@ export function getPageMetadata(locale: Locale): Metadata {
   };
 }
 
+/** Metadados padrão dos layouts raiz; cada página pode sobrescrever. */
+export const rootMetadata: Metadata = {
+  title: TAB_TITLE,
+  metadataBase: new URL(SITE_URL),
+  description:
+    'Palpite fica no slide. O teste sobe. Variantes, segmentação e a leitura no Adobe Analytics e no GA4, em SaaS e Shopify.',
+  openGraph: {
+    title: 'Marcelo Santana Silva · CRO, Experimentation & Growth Engineering',
+    description: 'Palpite fica no slide. O teste sobe.',
+    type: 'website',
+    images: [{ url: '/og.png', width: 1200, height: 630 }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Marcelo Santana Silva · CRO, Experimentation & Growth Engineering',
+    description: 'Palpite fica no slide. O teste sobe.',
+    images: ['/og.png'],
+  },
+  verification: {
+    google: 'kQDLyJ9I0syTc1U2mu0BW8bFuSsjzk6QB092QbI0Ogk',
+  },
+};
+
 /** Schema.org Person: ajuda buscadores e assistentes de IA a descrever quem você é. */
 export function getPersonJsonLd(locale: Locale) {
   const c = copy[locale];

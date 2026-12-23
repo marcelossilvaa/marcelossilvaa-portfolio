@@ -42,6 +42,7 @@ export function ExperienceSection({ locale, text }: ExperienceSectionProps) {
           {experiences.map((item, index) => {
             const isOpen = openId === item.id;
             const isCurrent = index === 0;
+            const [highlight, ...details] = item.summary ?? [];
 
             return (
               <Reveal key={item.id} delay={index * 0.06}>
@@ -80,6 +81,14 @@ export function ExperienceSection({ locale, text }: ExperienceSectionProps) {
                     <span className="v2-plus v2-timeline__plus" data-open={isOpen} aria-hidden="true" />
                   </button>
 
+                  {highlight && (
+                    <div className="-mt-2 pb-6 md:-mt-3 md:grid md:grid-cols-[10rem_minmax(0,1fr)] md:gap-4">
+                      <p className="max-w-3xl text-[0.95rem] leading-relaxed text-[var(--v2-muted)] md:col-start-2">
+                        {highlight}
+                      </p>
+                    </div>
+                  )}
+
                   <AnimatePresence initial={false}>
                     {isOpen && (
                       <motion.div
@@ -94,7 +103,7 @@ export function ExperienceSection({ locale, text }: ExperienceSectionProps) {
 
                           <div className="flex flex-col gap-4">
                             <ul className="flex flex-col gap-3 border-l border-[var(--v2-signal)] pl-5">
-                              {(item.summary ?? []).map((line) => (
+                              {details.map((line) => (
                                 <li key={line} className="text-[0.95rem] leading-relaxed text-[var(--v2-muted)]">
                                   {line}
                                 </li>

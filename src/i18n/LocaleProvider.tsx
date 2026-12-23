@@ -22,9 +22,15 @@ function isEnglishPath(pathname: string | null): boolean {
   return normalized === ENGLISH_PATH_SUFFIX || normalized.endsWith(`${ENGLISH_PATH_SUFFIX}`);
 }
 
-export function LocaleProvider({ children }: { children: React.ReactNode }) {
+type LocaleProviderProps = {
+  children: React.ReactNode;
+  /** Idioma da rota, usado já no HTML gerado no servidor. */
+  initialLocale?: Locale;
+};
+
+export function LocaleProvider({ children, initialLocale = 'pt' }: LocaleProviderProps) {
   const pathname = usePathname();
-  const [locale, setLocaleState] = useState<Locale>('pt');
+  const [locale, setLocaleState] = useState<Locale>(initialLocale);
   const [ready, setReady] = useState(false);
 
   useEffect(() => {

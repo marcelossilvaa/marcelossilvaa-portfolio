@@ -1,5 +1,8 @@
-import './v2.css';
+import type { Metadata } from 'next';
 import { Anton, JetBrains_Mono, Space_Grotesk } from 'next/font/google';
+import { getPageMetadata, getPersonJsonLd } from '@/content/seo';
+import V2Experience from '@/app/v2/V2Experience';
+import '@/app/v2/v2.css';
 
 const displayFont = Anton({
   subsets: ['latin'],
@@ -20,10 +23,16 @@ const monoFont = JetBrains_Mono({
   variable: '--font-v2-mono',
 });
 
-export default function V2Layout({ children }: { children: React.ReactNode }) {
+export const metadata: Metadata = getPageMetadata('en');
+
+export default function EnglishHome() {
   return (
     <div className={`${displayFont.variable} ${sansFont.variable} ${monoFont.variable}`}>
-      {children}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(getPersonJsonLd('en')) }}
+      />
+      <V2Experience locale="en" />
     </div>
   );
 }

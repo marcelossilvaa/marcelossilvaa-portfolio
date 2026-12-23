@@ -302,7 +302,6 @@ export function getProjectsData(locale: Locale): ProjectItem[] {
         ? 'Improved clarity of value proposition and easier lead capture through focused pages.'
         : 'Maior clareza na proposta de valor e melhor captura de interesse por meio de páginas focadas.',
       repoLink: '',
-      demoLink: 'http://www.aerodemandas.com.br/',
       image: GDXConsultoria,
       technologies: [
         { name: 'Next.js', image: Nextjs },
