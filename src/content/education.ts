@@ -74,8 +74,8 @@ export function getEducationData(locale: Locale): HistoryItem[] {
 /** Certificações em faixa secundária (menos evidência que os cards). */
 export function getEducationCredentials(locale: Locale): string[] {
   if (locale === 'en') {
-    return ['Adobe Target', 'GitHub Copilot'];
+    return ['Adobe Target', 'Adobe Analytics', 'GitHub Copilot'];
   }
 
-  return ['Adobe Target', 'GitHub Copilot'];
+  return ['Adobe Target', 'Adobe Analytics', 'GitHub Copilot'];
 }

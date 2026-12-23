@@ -100,6 +100,11 @@ export function getPersonJsonLd(locale: Locale) {
       },
       {
         '@type': 'EducationalOccupationalCredential',
+        name: 'Adobe Certified Professional – Adobe Analytics Business Practitioner',
+        recognizedBy: { '@type': 'Organization', name: 'Adobe' },
+      },
+      {
+        '@type': 'EducationalOccupationalCredential',
         name: 'GitHub Copilot',
         recognizedBy: { '@type': 'Organization', name: 'Microsoft' },
       },

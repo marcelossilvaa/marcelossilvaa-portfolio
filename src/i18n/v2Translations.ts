@@ -144,7 +144,7 @@ const pt: V2TranslationSchema = {
     ready: 'pronto',
   },
   hud: {
-    role: 'Full stack · SaaS · CRO',
+    role: 'CRO · Growth · Full stack',
     localTime: 'Hora local',
     scroll: 'Rolar',
     index: 'Índice',
@@ -238,7 +238,7 @@ const pt: V2TranslationSchema = {
     eyebrow: 'Agenda',
     title: 'Disponibilidade',
     lead:
-      'Aberto a posições e projetos full stack, SaaS, e-commerce, CRO e automação. Português nativo, inglês profissional.',
+      'Aberto a posições e projetos de CRO, experimentação, growth engineering e full stack. Português nativo, inglês intermediário.',
     pitch: 'Escolha um dia útil e me conte qual métrica está travada.',
     status: 'Aceitando novos projetos',
     cta: 'Agendar uma conversa',
@@ -301,7 +301,7 @@ const en: V2TranslationSchema = {
     ready: 'ready',
   },
   hud: {
-    role: 'Full stack · SaaS · CRO',
+    role: 'CRO · Growth · Full stack',
     localTime: 'Local time',
     scroll: 'Scroll',
     index: 'Index',
@@ -395,7 +395,7 @@ const en: V2TranslationSchema = {
     eyebrow: 'Availability',
     title: 'Availability',
     lead:
-      'Open to full-stack, SaaS, e-commerce, CRO and automation roles and projects. Portuguese native, professional English.',
+      'Open to CRO, experimentation, growth engineering and full-stack roles and projects. Native Portuguese, intermediate English.',
     pitch: 'Pick a weekday and tell me which metric is stuck.',
     status: 'Accepting new projects',
     cta: 'Schedule a conversation',

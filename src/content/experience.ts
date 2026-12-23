@@ -15,14 +15,14 @@ export function getProfessionalData(locale: Locale): HistoryItem[] {
         institution: 'inkPen',
         companyLink: 'https://www.linkedin.com/company/inkpenn/',
         summary: [
-          'Led MVP delivery for educational solutions focused on attendance automation.',
-          'Developed web and mobile front-end architecture with strong product collaboration.',
+          'Led front-end delivery of a school management MVP: digital roll call, class schedules and dashboards for teachers, office staff and principals.',
+          'Built the web and mobile interfaces, designed to replace paper-based attendance.',
         ],
       },
       {
         id: 2,
         image: Vasta,
-        title: 'Full-Stack Developer & Technical CRO',
+        title: 'Front-End Developer & Technical CRO',
         date: '2024 - 2025',
         institution: 'Vasta',
         companyLink: 'https://www.linkedin.com/company/vasta-me/posts/?feedView=all',
@@ -35,7 +35,7 @@ export function getProfessionalData(locale: Locale): HistoryItem[] {
       {
         id: 3,
         image: Webjump,
-        title: 'CRO Specialist & Front-End',
+        title: 'CRO & Experimentation Developer',
         date: '2025 - present',
         institution: 'Webjump',
         companyLink: 'https://www.linkedin.com/company/webjump/posts/?feedView=all',
@@ -57,14 +57,14 @@ export function getProfessionalData(locale: Locale): HistoryItem[] {
       institution: 'inkPen',
       companyLink: 'https://www.linkedin.com/company/inkpenn/',
       summary: [
-        'Liderança técnica na entrega de MVP para soluções educacionais com foco em automação de presença.',
-        'Desenvolvimento de arquitetura front-end web e mobile com visão de produto.',
+        'Liderança técnica do front-end no MVP de um sistema de gestão escolar: chamada virtual, grade de horários e painéis para professores, secretaria e direção.',
+        'Desenvolvimento das interfaces web e mobile, pensadas para substituir o registro de presença em papel.',
       ],
     },
     {
       id: 2,
       image: Vasta,
-      title: 'Desenvolvedor Full Stack & CRO técnico',
+      title: 'Desenvolvedor Front-End & CRO técnico',
       date: '2024 - 2025',
       institution: 'Vasta',
       companyLink: 'https://www.linkedin.com/company/vasta-me/posts/?feedView=all',
@@ -77,7 +77,7 @@ export function getProfessionalData(locale: Locale): HistoryItem[] {
     {
       id: 3,
       image: Webjump,
-      title: 'Especialista CRO & Front-End',
+      title: 'CRO & Experimentation Developer',
       date: '2025 - até o momento',
       institution: 'Webjump',
       companyLink: 'https://www.linkedin.com/company/webjump/posts/?feedView=all',
